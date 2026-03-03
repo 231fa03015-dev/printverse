@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "DM Serif Display", serif;
+  --font-mono: "Space Mono", monospace;
+
+  --color-paper: #E8E4DD;
+  --color-signal-red: #E63B2E;
+  --color-off-white: #F5F3EE;
+  --color-ink: #111111;
+}
+
+@layer base {
+  body {
+    @apply font-sans;
+  }
+}
+
+@layer utilities {
+  .noise-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.05;
+  }
+
+  .brutalist-border {
+    @apply border border-ink/10;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom noise filter */
+#noise-filter {
+  display: none;
+}
